@@ -1,3 +1,10 @@
+## Installation 
+
+> sudo apt-get update
+> sudo apt-get install python python-pip python-dev python-all-dev
+
+> sudo pip install -r requirements.txt
+
 ## Basic Commands - 
 
 > where is + ***name of location*** 
@@ -14,3 +21,6 @@
 
 > name *OR* who are you
 >> My name is Athena
+
+## Running Athena
+> python athena.py
