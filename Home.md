@@ -1,14 +1,14 @@
 ## Installation 
 
 ### For Debian/Ubuntu Systems - 
-##### Run the following in terminal - 
+#### Run the following in terminal - 
 + $ sudo apt-get update
 + $ sudo apt-get install python python-pip python-dev python-all-dev
 
 + $ sudo pip install -r requirements.txt
 
 ### For MacOS -
-##### Run the following in terminal - 
+#### Run the following in terminal - 
 + $ brew remove portaudio
 + $ brew install portaudio python python-dev pip pyaudio mpg321
 
