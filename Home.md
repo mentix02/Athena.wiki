@@ -3,14 +3,14 @@
 ### For Debian/Ubuntu Systems - 
 #### Run the following in terminal - 
 + $ sudo apt-get update
-+ $ sudo apt-get install python python-pip
++ $ sudo apt-get install python python-dev mpg321 python-pip
 
 + $ sudo pip install -r requirements.txt
 
 ### For MacOS -
 #### Run the following in terminal - 
-+ $ brew remove portaudio
-+ $ brew install portaudio python python-dev pip pyaudio mpg321
++ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null
++ $ brew install portaudio python pip pyaudio mpg321
 
 + $ sudo pip install -r requirements.txt
 
