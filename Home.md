@@ -3,7 +3,7 @@
 ### For Debian/Ubuntu Systems - 
 #### Run the following in terminal - 
 + $ sudo apt-get update
-+ $ sudo apt-get install python python-pip python-dev python-all-dev
++ $ sudo apt-get install python python-pip
 
 + $ sudo pip install -r requirements.txt
 
