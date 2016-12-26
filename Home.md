@@ -9,7 +9,7 @@
 
 ### For MacOS -
 #### Run the following in terminal - 
-+ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null
++ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null  *THIS IS ONLY IF YOU DON'T HACE BREW ALREADY INSTALLED*
 + $ brew install portaudio python pip pyaudio mpg321
 
 + $ sudo pip install -r requirements.txt
