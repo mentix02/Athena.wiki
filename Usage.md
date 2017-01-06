@@ -17,6 +17,7 @@ Some Examples -
 ***
 
 > User : I'm bored
+
 > Athena : Playing something now... \*__plays songs__\*
 
 #### AND MUCH MORE!
